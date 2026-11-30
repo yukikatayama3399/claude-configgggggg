@@ -58,7 +58,7 @@ HAWK の媒体資料・サンプルレポート・入稿用テキストテンプ
 | 種類 | 最新版 | ID |
 |---|---|---|
 | 媒体資料（Overview） | `FreakOut_HAWK_Overview_媒体資料_2026_10-12.pptx`（07_HAWK / 01_概要資料） | `1l834fpPZeamuW7n2XuBZVOTDzD2CmY_8` |
-| サンプルレポート（Meta） | `【サンプル】HAWK インサイトレポート（Meta）_20261130`（2026-11-30 時点は片山さんのマイドライブ。リール・動画対応版） | `1p66LS95PPLRFm1ut-B4QR_VtwVQhenQaoZ2DRv5htyo` |
+| サンプルレポート（Meta） | `【サンプル】HAWK インサイトレポート（Meta）_20261130`（07_HAWK / 01_概要資料。リール・動画対応版） | `1p66LS95PPLRFm1ut-B4QR_VtwVQhenQaoZ2DRv5htyo` |
 | 入稿用テキストテンプレート | `HAWK入稿用テキストテンプレート`（07_HAWK / 01_概要資料）※片山さんに最新か未確認 | `1syzwx6PsZDSFC9lNC9_kanK1lT6ZkB17A97EwjWGsN0` |
 
 命名と置き場所のルール:
