@@ -24,6 +24,15 @@
             "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/allow_slack_routine_post.py\""
           }
         ]
+      },
+      {
+        "matcher": "Bash|mcp__.*(create_draft|update_draft|reply|send_message)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/enforce_email_signature.py\""
+          }
+        ]
       }
     ]
   }
