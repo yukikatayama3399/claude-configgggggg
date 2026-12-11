@@ -55,11 +55,15 @@ https://markezine.jp/article/detail/77921
 ━━━━━━━━━━━━━━━━━━━━
 ```
 
-古い署名が残っている場所（見つけたら上の形に読み替える）:
-- フォーム返信トリアージ（trig_01B1bSkB75BHLFGRAfCVb2bN）が読む
-  `claude/clever-cannon-593o8s` の `.claude/skills/form-reply-triage/SKILL.md`。
-  定期実行の指示文のほうに「署名はこの形で上書き」と追記済み（2026-12-11）。
+署名が書いてある場所（2026-12-11 時点。署名を変えるときはここも全部揃える）:
+- `email/signature.txt`（正本）と、このファイルの上のブロック
+- Gmail 本体の署名設定
+- フォーム返信トリアージ（trig_01B1bSkB75BHLFGRAfCVb2bN）の指示文と、それが読む
+  `claude/clever-cannon-593o8s` の `.claude/skills/form-reply-triage/SKILL.md`
+  （`claude/kind-lovelace-gt4omd` にも同じファイルがある）。いずれも新しい署名に差し替え済み。
 - アカウント側のスキル `hawk-inbound-lead` の `references/templates.md`「署名（固定）」。
+  **ここだけ古い署名のまま**（リポジトリからは書き換えられない。片山さんがスキル設定で差し替える）。
+  差し替わるまでは、このスキルのテンプレの署名は使わず、上の署名を使う。
 
 ## 提案ステータス本番シートには書き込まない（2026-11-13 片山さん決定）
 
