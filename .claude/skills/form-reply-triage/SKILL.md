@@ -168,6 +168,9 @@ T1 の料金ブロックを落とし、デモ予約リンクを主役にする�
 
 ### 署名（全テンプレ共通・末尾に必ず付ける）
 
+2026-12-11 片山さん決定: この署名で固定。一字一句そのまま付ける。
+「▼HAWK 媒体資料 (Google Slide)」の行・リンクは絶対に付けない。
+
 ```
 --
 ━ FreakOut Inc., ━━━━━━━━━━━
@@ -185,8 +188,9 @@ tel: 03-6721-1742
 http://fout.jp/
 ▼HAWK
 https://www.fout.co.jp/freakout/product/hawk/
-▼HAWK 媒体資料 (Google Slide)
-https://x.gd/VEXzp
+▼MarkeZine
+SNS広告運用、AIにどこまで任せるか。「HAWK」に見る“運用の未来”
+https://markezine.jp/article/detail/77921
 ━━━━━━━━━━━━━━━━━━━━
 ```
 
