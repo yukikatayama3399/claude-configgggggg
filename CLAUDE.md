@@ -38,7 +38,7 @@ http://fout.jp/
 https://www.fout.co.jp/freakout/product/hawk/
 ▼MarkeZine
 SNS広告運用、AIにどこまで任せるか。「HAWK」に見る“運用の未来”
-https://markezine.jp/article/detail/77921?p=2&anchor=0
+https://markezine.jp/article/detail/77921
 ━━━━━━━━━━━━━━━━━━━━
 ```
 
