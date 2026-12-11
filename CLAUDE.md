@@ -12,6 +12,42 @@
   投稿するものは、これまでどおり自動で送ってよい。
 - 新しく定期実行や自動化を作るときも、宛先が片山さん本人か決まったチャンネル以外なら、送らずに下書きで止める。
 
+## メール署名（2026-12-11 片山さん決定）
+
+メールの下書きに付ける署名は**下の形だけ**を使う。スキルやテンプレに別の署名が書いてあっても、こちらが優先。
+
+- **「▼HAWK 媒体資料 (Google Slide)」の行とそのURL（`x.gd/VEXzp`、`1jNYfsyb…` のスライド）は絶対に付けない。**
+- 代わりに「▼MarkeZine」の3行を入れる（2026-12-11 追加）。
+- 本文に「媒体資料は署名のリンクから」と書かない（署名にリンクはもう無い）。
+
+```
+━ FreakOut Inc., ━━━━━━━━━━━
+株式会社フリークアウト
+HAWK Division
+片山 優希 Yuki Katayama
+email: yuki.katayama@fout.jp
+mobile: 090-9871-9937
+
+〒106-0032 東京都港区六本木7-15-9
+住友不動産六本木セントラルタワー ７F
+tel: 03-6721-1742
+
+▼HP
+http://fout.jp/
+▼HAWK
+https://www.fout.co.jp/freakout/product/hawk/
+▼MarkeZine
+SNS広告運用、AIにどこまで任せるか。「HAWK」に見る“運用の未来”
+https://markezine.jp/article/detail/77921?p=2&anchor=0
+━━━━━━━━━━━━━━━━━━━━
+```
+
+古い署名が残っている場所（見つけたら上の形に読み替える）:
+- フォーム返信トリアージ（trig_01B1bSkB75BHLFGRAfCVb2bN）が読む
+  `claude/clever-cannon-593o8s` の `.claude/skills/form-reply-triage/SKILL.md`。
+  定期実行の指示文のほうに「署名はこの形で上書き」と追記済み（2026-12-11）。
+- アカウント側のスキル `hawk-inbound-lead` の `references/templates.md`「署名（固定）」。
+
 ## 提案ステータス本番シートには書き込まない（2026-11-13 片山さん決定）
 
 本番の「提案ステータス」（ヨミ管理）シート
